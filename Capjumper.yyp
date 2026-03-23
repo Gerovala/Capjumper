@@ -52,8 +52,11 @@
   "name":"Capjumper",
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"obj_plat_horiz","path":"objects/obj_plat_horiz/obj_plat_horiz.yy",},},
+    {"id":{"name":"obj_plat_movel","path":"objects/obj_plat_movel/obj_plat_movel.yy",},},
+    {"id":{"name":"Obj_plat_queda","path":"objects/Obj_plat_queda/Obj_plat_queda.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"bip_bop","path":"sounds/bip_bop/bip_bop.yy",},},
     {"id":{"name":"bip","path":"sounds/bip/bip.yy",},},
     {"id":{"name":"effervesce","path":"sounds/effervesce/effervesce.yy",},},
@@ -93,7 +96,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
